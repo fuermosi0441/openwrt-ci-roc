@@ -66,7 +66,7 @@ jobs:
       contents: read
       actions: read
     concurrency:
-      group: openwrt-${{ inputs.artifact_prefix }}-${{ github.ref }}
+      group: openwrt-${{ inputs.artifact_prefix }}-${{ github.ref }}-v2
       cancel-in-progress: false
     outputs:
       artifact_name: ${{ steps.variables.outputs.artifact_name }}
@@ -361,7 +361,7 @@ jobs:
       contents: write
       actions: read
     concurrency:
-      group: openwrt-release-${{ github.repository }}-${{ inputs.artifact_prefix }}
+      group: openwrt-release-${{ github.repository }}-${{ inputs.artifact_prefix }}-v2
       cancel-in-progress: false
 
     steps:
